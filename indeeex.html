@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Art’s Bites | Pet Shop & Shirt Designs NYC</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ffcb77;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1558944351-c36b1e6ca0f1?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      background-color: rgba(0,0,0,0.45);
+      background-blend-mode: multiply;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #ffcb77;
+      color: #333;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffc14d;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #444;
+    }
+
+    /* Grid sections */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      color: #ff8c00;
+      margin-bottom: 10px;
+    }
+
+    .product img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h4 {
+      color: #ff8c00;
+      margin-bottom: 5px;
+    }
+
+    .testimonials {
+      background: #fff8f0;
+      border-radius: 12px;
+      padding: 50px 20px;
+    }
+
+    .testimonial {
+      max-width: 700px;
+      margin: 20px auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .testimonial h4 {
+      text-align: right;
+      color: #ff8c00;
+      margin-top: 10px;
+    }
+
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    footer {
+      background: #ffcb77;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.3rem; }
+      .hero p { font-size: 1rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>🐾 Art’s Bites – Pet Shop & Shirt Designs NYC</header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Welcome to Art’s Bites</h1>
+    <p>New York’s favorite spot for pets, treats & trendy tees for pet lovers.</p>
+    <button class="btn">Shop Shirts & Treats</button>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Pet Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Pet Grooming</h3>
+        <p>Professional grooming that keeps every fur baby fresh and photo-ready.</p>
+      </div>
+      <div class="card">
+        <h3>Healthy Treats</h3>
+        <p>Freshly baked bites with natural ingredients, straight from our NYC kitchen.</p>
+      </div>
+      <div class="card">
+        <h3>Pet Sitting</h3>
+        <p>Reliable care & cuddles for your pets while you’re away.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <h2>Pet Products</h2>
+    <div class="grid">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1612832020724-4b3c7b8a2a4a?auto=format&fit=crop&w=800&q=80" alt="Dog Treats">
+        <div class="product-info">
+          <h4>Art’s Signature Dog Treats</h4>
+          <p>All-natural bites baked fresh — paw-licking good!</p>
+        </div>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1616780972680-1a2b293f7328?auto=format&fit=crop&w=800&q=80" alt="Cat Toy">
+        <div class="product-info">
+          <h4>Playful Cat Toys</h4>
+          <p>Fun, durable, and made to keep whiskers twitching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHIRT DESIGNS / MERCH -->
+  <section id="merch">
+    <h2>Shirt Designs & Merch</h2>
+    <div class="grid">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1603808033192-085a7c2c3d35?auto=format&fit=crop&w=800&q=80" alt="Dog Lover Shirt">
+        <div class="product-info">
+          <h4>"Dog Mom" Graphic Tee</h4>
+          <p>Soft cotton, bold design — perfect for proud pet parents.</p>
+          <button class="btn">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1593032465171-8d933d99f7d0?auto=format&fit=crop&w=800&q=80" alt="Cat Shirt">
+        <div class="product-info">
+          <h4>"Purrfect Vibes" Tee</h4>
+          <p>Minimalist design that every cat lover will adore.</p>
+          <button class="btn">Shop Now</button>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1578768079055-cb1aab5e1b3e?auto=format&fit=crop&w=800&q=80" alt="Pet Hoodie">
+        <div class="product-info">
+          <h4>Pet & Owner Hoodie Set</h4>
+          <p>Matching hoodies for you and your furry friend — total goals!</p>
+          <button class="btn">Shop Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Customers Say</h2>
+    <div class="testimonial">
+      <p>“Art’s Bites is a vibe! Got matching hoodies for me and my dog — total head-turner.”</p>
+      <h4>– Chris, Brooklyn</h4>
+    </div>
+    <div class="testimonial">
+      <p>“Their homemade treats and cute shirts make gift-shopping easy!”</p>
+      <h4>– Naomi, Queens</h4>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Art’s Bites – Pet Shop & Shirt Designs NYC 🐾
+  </footer>
+
+</body>
+</html>
